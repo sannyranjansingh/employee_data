@@ -5,6 +5,7 @@ require("dotenv").config();
 
 const employeeRoutes = require("./routes/employeeRoutes");
 const productRoutes = require("./routes/productRoutes");
+const categoryRoutes = require("./routes/categoryRoutes");
 
 const app = express();
 
@@ -24,6 +25,9 @@ app.use("/api/employees", employeeRoutes);
 
 // Product API
 app.use("/api/products", productRoutes);
+
+// Category API
+app.use("/api/categories", categoryRoutes);
 
 const PORT = process.env.PORT || 5001;
 
